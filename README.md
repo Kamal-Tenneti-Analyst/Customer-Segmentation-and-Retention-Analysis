@@ -3,7 +3,7 @@
 An end-to-end BI project on who buys, who returns and which customers need action, using Excel, SQL Server, Python and Tableau Public.
 
 
-![image alt]()
+![image alt](https://github.com/Kamal-Tenneti-Analyst/Customer-Segmentation-and-Retention-Analysis/blob/d749d8d8f1a322226b8c8958c2e344570b613579/Data%20Visualization/Screenshot%202026-12-31%20175334.png)
 
 ## Business questions
 - How many customers return, and how much does revenue depend on a few?
